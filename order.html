@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('assart/coffee2png.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+        .center-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .order-form {
+            background: rgba(255,255,255,0.95);
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+            min-width: 350px;
+            text-align: center;
+        }
+        .order-form input, .order-form textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        .order-form button {
+            padding: 10px 30px;
+            border-radius: 6px;
+            border: none;
+            background: #6b4f1d;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .order-form button:hover {
+            background: #8b6f3d;
+        }
+        .order-form h2 {
+            margin-bottom: 20px;
+        }
+        .login-link {
+            margin-top: 20px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="center-box">
+        <form class="order-form">
+            <h2>Order Form</h2>
+            <input type="text" name="customer_name" placeholder="Customer Name" required>
+            <input type="text" name="customer_number" placeholder="Customer Number" required>
+            <input type="text" name="order_id" placeholder="Order ID" required>
+            <input type="text" name="pricing_info" placeholder="Pricing Information" required>
+            <input type="text" name="payment_info" placeholder="Payment Information" required>
+            <input type="text" name="delivery_address" placeholder="Delivery Address" required>
+            <input type="text" name="contact_info" placeholder="Contact Info" required>
+            <input type="time" name="order_time" placeholder="Order Time" required>
+                       <textarea name="instructions" placeholder="Special Instructions" rows="5"></textarea>
+            <button type="submit">Submit Order</button>
+            <a class="login-link" href="login.html">Go to Login Page</a>
+        </form>
+    </div>
+</body>
+</html>
